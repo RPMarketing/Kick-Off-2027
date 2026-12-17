@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RainPhil Kick-Off 2027 Invitation</title>
+<meta name="claude:search" content="An interactive digital invitation to a company kick-off meeting at a beach resort in Palawan, January 7-10, 2027. Open the cover, watch the countdown, browse the day-by-day schedule, read the Day 2 agenda, see the venue, and flip through a photo look book for the beach dress code. Ocean-themed with animated waves, like an event e-invite.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,800;1,600&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0a2540;--deep:#0d3b66;--teal:#14b8a6;--aqua:#7fdbd2;--sand:#f7ead2;--coral:#ff7a59;--ink:#10243a;--card:#ffffff}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Poppins',system-ui,sans-serif;color:var(--ink);background:var(--sand);line-height:1.55;overflow-x:hidden}
+body.locked{overflow:hidden;height:100vh}
+h1,h2,h3{font-family:'Playfair Display',Georgia,serif}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body class="locked">
+
+<!-- COVER -->
+<style>
+#cover{position:fixed;inset:0;z-index:50;background:linear-gradient(180deg,#06182c 0%,var(--deep) 55%,#1a7f8e 100%);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px;transition:transform .9s cubic-bezier(.7,0,.2,1)}
+#cover.open{transform:translateY(-100%)}
+#cover .stars{pointer-events:none;position:absolute;inset:0;background-image:radial-gradient(2px 2px at 20% 30%,#fff8,transparent),radial-gradient(1.5px 1.5px at 70% 20%,#fff9,transparent),radial-gradient(2px 2px at 40% 60%,#fff6,transparent),radial-gradient(1.5px 1.5px at 85% 55%,#fff8,transparent),radial-gradient(1.5px 1.5px at 10% 75%,#fff6,transparent);opacity:.8}
+.env{position:relative;width:min(300px,76vw);height:200px;margin:0 auto 34px;animation:float 3.4s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-10px)}}
+.env .body{position:absolute;inset:0;background:var(--sand);border-radius:10px;box-shadow:0 20px 40px #0008}
+.env .flap{position:absolute;left:0;right:0;top:0;height:100px;background:#ecd9b4;clip-path:polygon(0 0,100% 0,50% 100%);border-radius:10px 10px 0 0}
+.env .seal{position:absolute;left:50%;top:78px;transform:translateX(-50%);width:46px;height:46px;border-radius:50%;background:var(--coral);display:grid;place-items:center;font-size:22px;box-shadow:0 4px 10px #0006}
+.env .bottom{position:absolute;left:0;right:0;bottom:0;height:110px;background:#f1e0bf;clip-path:polygon(0 100%,100% 100%,100% 0,50% 70%,0 0);border-radius:0 0 10px 10px}
+#cover .kicker{letter-spacing:.35em;font-size:12px;text-transform:uppercase;color:var(--aqua)}
+#cover h1{font-size:clamp(30px,8vw,52px);margin:8px 0 6px;font-weight:800}
+#cover p.sub{opacity:.85;margin-bottom:28px;font-weight:300}
+#cover .env,#cover .kicker,#cover h1,#cover .sub,#cover .btn{position:relative;z-index:2}
+.btn{font:inherit;font-weight:600;border:0;cursor:pointer;border-radius:999px;padding:14px 30px;background:var(--coral);color:#fff;font-size:16px;box-shadow:0 8px 20px #ff7a5955;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 12px 26px #ff7a5977}
+.btn.ghost{background:transparent;color:var(--deep);border:2px solid var(--deep);box-shadow:none}
+</style>
+<section id="cover">
+  <div class="stars"></div>
+  <div class="env" aria-hidden="true"><div class="body"></div><div class="bottom"></div><div class="flap"></div><div class="seal">🌊</div></div>
+  <div class="kicker">You're invited</div>
+  <h1>RainPhil Kick-Off 2027</h1>
+  <p class="sub">Something special is waiting for you</p>
+  <button class="btn" id="openBtn">Open invitation</button>
+</section>
+
+<!-- HERO -->
+<style>
+#hero{position:relative;min-height:100vh;background:linear-gradient(180deg,#0a2540 0%,#0d3b66 45%,#1a8c97 100%);color:#fff;text-align:center;padding:90px 22px 170px;overflow:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center}
+#hero .sun{position:absolute;top:9%;right:12%;width:90px;height:90px;border-radius:50%;background:radial-gradient(circle,#ffd9a0,#ff9d6b);box-shadow:0 0 80px 20px #ff9d6b66;animation:glow 4s ease-in-out infinite}
+@keyframes glow{50%{box-shadow:0 0 110px 34px #ff9d6b88}}
+#hero .kicker{letter-spacing:.35em;font-size:12px;text-transform:uppercase;color:var(--aqua);position:relative}
+#hero h1{font-size:clamp(40px,11vw,92px);font-weight:800;line-height:1.02;margin:14px 0;position:relative}
+#hero h1 em{font-style:italic;color:var(--aqua);font-weight:600}
+#hero .tag{font-family:'Playfair Display',serif;font-style:italic;font-size:clamp(18px,4.5vw,28px);color:var(--sand);position:relative;max-width:640px}
+#hero .formal{position:relative;max-width:520px;margin-top:18px;font-weight:300;opacity:.9;font-size:15px}
+#hero .when{margin-top:26px;font-weight:500;letter-spacing:.08em;position:relative}
+#hero .where{opacity:.85;font-weight:300;position:relative}
+.waves{position:absolute;left:0;bottom:-2px;width:100%;height:150px}
+.waves .w{animation:wave 9s linear infinite;transform-origin:center}
+.waves .w2{animation-duration:13s;animation-direction:reverse}
+.waves .w3{animation-duration:18s}
+@keyframes wave{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.scroll{position:absolute;bottom:160px;left:50%;transform:translateX(-50%);font-size:12px;letter-spacing:.25em;opacity:.7;animation:bob 2s infinite}
+@keyframes bob{50%{transform:translate(-50%,8px)}}
+</style>
+<header id="hero">
+  <div class="sun"></div>
+  <div class="kicker">You're invited to the</div>
+  <h1>2027<br><em>Kick-Off</em><br>Meeting</h1>
+  <p class="tag">Together, Making Waves, Breaking Limits</p>
+  <p class="formal">Let's come together as one RainPhil team and set our direction for the year ahead.</p>
+  <p class="when">JANUARY 7 – 10, 2027</p>
+  <p class="where">Amorita Resort · Puerto Princesa, Palawan</p>
+  <div class="scroll">SCROLL ↓</div>
+  <svg class="waves" viewBox="0 0 2400 150" preserveAspectRatio="none" style="width:200%" aria-hidden="true">
+    <path class="w w3" fill="#7fdbd2" fill-opacity=".35" d="M0 70 Q150 20 300 70 T600 70 T900 70 T1200 70 T1500 70 T1800 70 T2100 70 T2400 70 V150 H0Z"/>
+    <path class="w w2" fill="#f7ead2" fill-opacity=".55" d="M0 90 Q150 50 300 90 T600 90 T900 90 T1200 90 T1500 90 T1800 90 T2100 90 T2400 90 V150 H0Z"/>
+    <path class="w" fill="#f7ead2" d="M0 115 Q150 80 300 115 T600 115 T900 115 T1200 115 T1500 115 T1800 115 T2100 115 T2400 115 V150 H0Z"/>
+  </svg>
+</header>
+
+<!-- MESSAGE -->
+<style>
+#message{max-width:860px}
+.letter{background:#fff;border-radius:22px;box-shadow:0 14px 34px #0a254022;padding:34px 28px;border-top:6px solid var(--coral)}
+.letter .sal{font-family:'Playfair Display',serif;font-size:20px;color:var(--deep);margin-bottom:12px}
+.letter p{color:#2f4357;margin-bottom:12px;font-weight:300;font-size:16px}
+.letter p b{font-weight:600;color:var(--ink)}
+.letter .sig{margin-top:18px;font-family:'Playfair Display',serif;font-style:italic;color:var(--deep)}
+.vals{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:22px}
+@media (max-width:600px){.vals{grid-template-columns:1fr}.letter{padding:26px 20px}}
+.val{background:var(--sand);border-radius:16px;padding:16px 18px}
+.val b{display:block;color:var(--deep);font-family:'Playfair Display',serif;font-size:18px;margin-bottom:2px}
+.val span{font-size:14px;color:#41566b;font-weight:300}
+</style>
+<section class="block" id="message">
+  <h2>Why the Kick-Off matters</h2>
+  <p class="lead">One day, every team, one shared direction for 2027</p>
+  <div class="letter">
+    <div class="sal">Hi RainPhil Team!</div>
+    <p>Join us at the <b>2027 Kick-Off Meeting</b> on <b>January 7–10, 2027</b> at Amorita Resort &amp; Spa in Puerto Princesa, Palawan.</p>
+    <p>The Kick-Off Meeting is where we come together as one team to see where we stand, hear what each department has planned, and set the goals we will work on together this year. It only works when everyone is there, so we would love to see you.</p>
+    <div class="vals">
+      <div class="val"><b>One direction</b><span>Hear management's 2027 company direction and priorities.</span></div>
+      <div class="val"><b>Every team, one stage</b><span>Nine department presentations on plans, targets and updates.</span></div>
+      <div class="val"><b>Compliance and quality</b><span>Stay current on compliance and ISO updates.</span></div>
+      <div class="val"><b>Recognition</b><span>Celebrate our people, achievements and tenures at the awards night.</span></div>
+    </div>
+    <p style="margin-top:20px">See you in Palawan!</p>
+    <div class="sig">Together, making waves,<br>RainPhil Kick-Off 2027</div>
+  </div>
+</section>
+
+<!-- COUNTDOWN -->
+<style>
+section.block{max-width:920px;margin:0 auto;padding:64px 22px}
+section.block h2{font-size:clamp(28px,6vw,40px);color:var(--deep);text-align:center;margin-bottom:8px}
+section.block .lead{text-align:center;color:#41566b;margin-bottom:30px;font-weight:300}
+.count{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;max-width:560px;margin:0 auto}
+.count div{background:var(--deep);color:#fff;border-radius:16px;padding:18px 6px;text-align:center;box-shadow:0 10px 24px #0d3b6633}
+.count b{display:block;font-family:'Playfair Display',serif;font-size:clamp(28px,8vw,44px);line-height:1}
+.count span{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--aqua)}
+#cdMsg{text-align:center;margin-top:16px;font-weight:500;color:var(--coral)}
+</style>
+<section class="block" id="countdown">
+  <h2>The wave is coming</h2>
+  <p class="lead">Counting down to Day 1 — January 7, 2027</p>
+  <div class="count" id="cd">
+    <div><b id="cd-d">--</b><span>Days</span></div>
+    <div><b id="cd-h">--</b><span>Hours</span></div>
+    <div><b id="cd-m">--</b><span>Mins</span></div>
+    <div><b id="cd-s">--</b><span>Secs</span></div>
+  </div>
+  <p id="cdMsg"></p>
+</section>
+
+<!-- SCHEDULE -->
+<style>
+.tabs{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-bottom:22px}
+.tab{font:inherit;border:2px solid var(--deep);background:transparent;color:var(--deep);padding:10px 18px;border-radius:999px;cursor:pointer;font-weight:500;transition:.2s}
+.tab small{display:block;font-size:10px;letter-spacing:.14em;opacity:.7;text-transform:uppercase}
+.tab.on{background:var(--deep);color:#fff}
+.day{display:none;background:var(--card);border-radius:22px;padding:28px 26px;box-shadow:0 14px 34px #0a254022;animation:rise .5s ease}
+.day.on{display:block}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}}
+.day h3{font-size:26px;color:var(--deep)}
+.day .date{color:var(--teal);font-weight:600;letter-spacing:.1em;font-size:13px;text-transform:uppercase;margin-bottom:12px}
+.day ul{list-style:none;margin-top:12px}
+.day li{padding:10px 0 10px 34px;position:relative;border-top:1px dashed #0d3b6626}
+.day li::before{content:"🌴";position:absolute;left:0;top:9px}
+.note{font-size:13px;color:#6a7c8e;margin-top:14px;font-style:italic}
+</style>
+<section class="block" id="schedule">
+  <h2>Your four days</h2>
+  <p class="lead">Tap a day to see what's in store</p>
+  <div class="tabs" role="tablist">
+    <button class="tab on" data-d="0"><small>Jan 7</small>Day 1</button>
+    <button class="tab" data-d="1"><small>Jan 8</small>Day 2</button>
+    <button class="tab" data-d="2"><small>Jan 9</small>Day 3</button>
+    <button class="tab" data-d="3"><small>Jan 10</small>Day 4</button>
+  </div>
+  <article class="day on">
+    <div class="date">Thursday · January 7</div><h3>Arrival &amp; Welcome</h3>
+    <ul><li>Travel to Puerto Princesa, Palawan</li><li>Check-in at Amorita Resort</li><li>Welcome dinner and settling in</li></ul>
+  </article>
+  <article class="day">
+    <div class="date">Friday · January 8</div><h3>Kick-Off Meeting</h3>
+    <ul><li>Meeting proper at the Dita Hall Function Room, Amorita Resort &amp; Spa. See the agenda below.</li><li>Golden Hour: Afterglow, our social night, dinner and awards (program to follow)</li></ul>
+    <h4 style="font-family:'Playfair Display',serif;color:var(--deep);font-size:20px;margin:18px 0 10px">Day 2 agenda · Dita Hall Function Room</h4>
+  <div class="draft"><span>📝</span><span>The meeting proper agenda is not final yet. Times and presenters may still change.</span></div>
+  <div class="ag">
+    <div class="hd"><b>2027 Kick-Off Meeting</b><span>Meeting proper · Host: Ms. Faith Flores</span></div>
+    <div class="it"><div class="t">8:15 – 8:30 AM</div><div class="a">Registration</div></div>
+    <div class="it"><div class="t">8:30 – 8:45 AM</div><div class="a">Opening prayer, national anthem, house rules<small>Host</small></div></div>
+    <div class="it"><div class="t">8:45 – 9:15 AM</div><div class="a">Opening remarks and 2027 company direction<small>Management</small></div></div>
+    <div class="it"><div class="t">9:15 – 9:25 AM</div><div class="a">Compliance updates<small>Compliance representative</small></div></div>
+    <div class="it"><div class="t">9:25 – 9:35 AM</div><div class="a">ISO updates<small>ISO representative</small></div></div>
+    <div class="it"><div class="t">9:35 – 10:10 AM</div><div class="a">Department presentation 1<small>Sales</small></div></div>
+    <div class="it"><div class="t">10:10 – 10:45 AM</div><div class="a">Department presentation 2<small>Application</small></div></div>
+    <div class="it brk"><div class="t">10:45 – 11:00 AM</div><div class="a">☕ Morning break</div></div>
+    <div class="it"><div class="t">11:00 – 11:10 AM</div><div class="a">Department presentation 3<small>Marketing</small></div></div>
+    <div class="it"><div class="t">11:10 – 11:45 AM</div><div class="a">Department presentation 4<small>Finance</small></div></div>
+    <div class="it brk"><div class="t">11:45 AM – 12:45 PM</div><div class="a">🍽️ Lunch</div></div>
+    <div class="it"><div class="t">12:45 – 1:00 PM</div><div class="a">Energizer<small>Host</small></div></div>
+    <div class="it"><div class="t">1:00 – 1:35 PM</div><div class="a">Department presentation 5<small>Logistics</small></div></div>
+    <div class="it"><div class="t">1:35 – 2:10 PM</div><div class="a">Department presentation 6<small>Service</small></div></div>
+    <div class="it"><div class="t">2:10 – 2:45 PM</div><div class="a">Department presentation 7<small>HR</small></div></div>
+    <div class="it brk"><div class="t">2:45 – 3:00 PM</div><div class="a">☕ Afternoon break</div></div>
+    <div class="it"><div class="t">3:00 – 3:35 PM</div><div class="a">Department presentation 8<small>Bidding</small></div></div>
+    <div class="it"><div class="t">3:35 – 3:45 PM</div><div class="a">Department presentation 9<small>Digital Solutions</small></div></div>
+    <div class="it"><div class="t">3:45 – 4:15 PM</div><div class="a">Closing remarks and group photo<small>Management and host</small></div></div>
+    <div class="it eve"><div class="t">Evening</div><div class="a">🌅 Golden Hour: Afterglow<small>Social night, dinner and awards. Program to follow.</small></div></div>
+  </div>
+    <div class="card light gh" style="margin-top:18px;background:linear-gradient(135deg,#fff3e2,#ffd9b8)"><span class="em">🌅</span><h3>Golden Hour: Afterglow</h3><p>Social night, dinner and awards at the Dita Hall Function Room.<br>Hosts: Ms. Gab &amp; Sir JM<br>Program to follow.</p><span class="chip">Jan 8 · Evening</span></div>
+    <div id="lookbook" style="margin-top:26px">
+  <h4 style="font-family:'Playfair Display',serif;color:var(--deep);font-size:20px;margin-bottom:4px">Look book</h4>
+  <p style="color:#41566b;font-weight:300;margin-bottom:16px">Dress code for Golden Hour: Afterglow</p>
+  <div class="pal">
+    <img src="images/palette.jpg" alt="Golden Hour sunset color palette">
+    <div>
+      <h3>Golden Hour palette</h3>
+      <p><b>Long beach dress:</b> orange, yellow, gold</p>
+      <p><b>Boho:</b> white, beige, off-white, brown</p>
+    </div>
+  </div>
+  <div class="seg"><button class="on" data-g="w">Women</button><button data-g="m">Men</button></div>
+  <div class="rule" id="ruleTxt"></div>
+  <div class="rail" id="rail"></div>
+  <div class="nav" id="nav"><button id="prevL" aria-label="Previous look">‹</button><button id="nextL" aria-label="Next look">›</button></div>
+  <p class="note" style="text-align:center;margin-top:14px">Style inspiration only. Wear what feels comfortable and breezy.</p>
+</div>
+  </article>
+  <article class="day">
+    <div class="date">Saturday · January 9</div><h3>Explore Palawan</h3>
+    <ul><li>Tour and free-and-easy time, prepared by the Tour committee</li></ul>
+    <p class="note">Tour details to be announced.</p>
+  </article>
+  <article class="day">
+    <div class="date">Sunday · January 10</div><h3>Farewell &amp; Travel Home</h3>
+    <ul><li>Breakfast and check-out</li><li>Travel back to Manila</li></ul>
+  </article>
+  <p class="note" style="text-align:center">Exact times will be shared by the Program committee.</p>
+</section>
+
+<!-- AGENDA -->
+<style>
+.draft{display:flex;gap:10px;align-items:flex-start;background:#fff3d6;border:1.5px solid #f2b84b;color:#7a5200;border-radius:14px;padding:12px 16px;margin:0 auto 22px;max-width:640px;font-size:14px;font-weight:500}
+.ag{background:#fff;border-radius:22px;box-shadow:0 14px 34px #0a254022;max-width:700px;margin:0 auto;overflow:hidden}
+.ag .hd{background:var(--deep);color:#fff;padding:18px 22px}
+.ag .hd b{font-family:'Playfair Display',serif;font-size:20px;display:block}
+.ag .hd span{font-size:13px;color:var(--aqua);font-weight:300}
+.ag .it{display:grid;grid-template-columns:128px 1fr;gap:6px 14px;padding:12px 22px;border-top:1px solid #0d3b6615;align-items:center}
+.ag .it .t{font-weight:600;color:var(--teal);font-size:13px;letter-spacing:.02em}
+.ag .it .a{font-weight:500;color:var(--ink)}
+.ag .it .a small{display:block;font-weight:300;color:#6a7c8e;font-size:12.5px}
+.ag .it.brk{background:#fdebc9}
+.ag .it.brk .a{text-align:left;font-weight:500;color:#7a5200}
+.ag .it.eve{background:linear-gradient(90deg,#ffe2c2,#ffc59a);}
+.ag .it.eve .t{color:#b4492a}
+@media (max-width:520px){.ag .it{grid-template-columns:1fr;gap:2px}}
+</style>
+
+
+<style>
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+@media (max-width:640px){.grid2{grid-template-columns:1fr}.scroll{display:none}}
+.card{background:var(--deep);color:#fff;border-radius:22px;padding:28px 24px;position:relative;overflow:hidden}
+.card.light{background:#fff;color:var(--ink);box-shadow:0 14px 34px #0a254022}
+.card h3{font-size:22px;margin-bottom:8px}
+.card .em{font-size:34px;display:block;margin-bottom:6px}
+.card p{font-weight:300;font-size:15px}
+.card.light p{color:#41566b}
+.chip{display:inline-block;margin-top:10px;background:#7fdbd233;color:var(--aqua);padding:4px 12px;border-radius:999px;font-size:12px}
+.card.light .chip{background:#14b8a622;color:#0b7f73}
+</style>
+
+
+<!-- LOOKBOOK -->
+<style>
+.pal{display:flex;gap:18px;align-items:center;background:#fff;border-radius:22px;box-shadow:0 14px 34px #0a254022;padding:16px;max-width:640px;margin:0 auto 22px}
+.pal img{width:150px;border-radius:14px;display:block;flex:0 0 auto}
+.pal h3{font-size:20px;color:var(--deep);margin-bottom:6px}
+.pal p{font-size:14px;color:#41566b;font-weight:300;margin-top:4px}
+.pal p b{font-weight:600;color:var(--ink)}
+@media (max-width:520px){.pal{flex-direction:column;text-align:center}.pal img{width:60%}}
+.seg{display:flex;justify-content:center;gap:8px;margin-bottom:20px}
+.seg button{font:inherit;font-weight:500;border:2px solid var(--deep);background:transparent;color:var(--deep);padding:10px 22px;border-radius:999px;cursor:pointer}
+.seg button.on{background:var(--deep);color:#fff}
+.rule{text-align:center;background:#fff;border-radius:16px;padding:14px 16px;margin:0 auto 20px;max-width:520px;box-shadow:0 8px 22px #0a254018;font-weight:500;color:var(--deep)}
+.rail{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 4px 18px;-webkit-overflow-scrolling:touch;justify-content:safe center}
+.look{flex:0 0 min(300px,80%);scroll-snap-align:center;min-width:0;background:#fff;border-radius:22px;overflow:hidden;box-shadow:0 14px 34px #0a254022}
+.look.wide{flex-basis:min(480px,92%)}
+.look img{width:100%;display:block}
+.look .txt{padding:14px 18px 16px}
+.look h3{font-size:19px;color:var(--deep)}
+.look p{font-size:14px;color:#41566b;font-weight:300;margin-top:3px}
+.nav{display:flex;justify-content:center;gap:10px}
+.nav button{font:inherit;border:0;background:var(--deep);color:#fff;width:42px;height:42px;border-radius:50%;cursor:pointer;font-size:18px}
+</style>
+
+<script>
+(function(){
+  var D={
+    w:{rule:'Women: long beach dress',looks:[
+      {img:'images/women-board.jpg',alt:'Golden Hour inspiration board with long sunset-colored dresses',t:'Sunset shades',d:'Flowing long dresses in orange, coral, pink and gold, with warm earthy tones.',wide:1}]},
+    m:{rule:'Men: coastal beach wear',looks:[
+      {img:'images/men-cream.jpg',alt:'Man in a cream embroidered short-sleeve shirt and cream pants on a beach',t:'Cream set',d:'A cream short-sleeve shirt with simple detail, matching relaxed pants and loafers.'},
+      {img:'images/men-white.jpg',alt:'Man in an open white linen shirt and white linen pants by a pool',t:'All-white linen',d:'A relaxed white linen shirt and pants. Easy, light and cool.'}]}
+  };
+  var rail=document.getElementById('rail'),ruleTxt=document.getElementById('ruleTxt'),nav=document.getElementById('nav');
+  function show(g){
+    ruleTxt.textContent=D[g].rule;
+    rail.innerHTML=D[g].looks.map(function(l){
+      return '<article class="look'+(l.wide?' wide':'')+'"><img src="'+l.img+'" alt="'+l.alt+'"><div class="txt"><h3>'+l.t+'</h3><p>'+l.d+'</p></div></article>';
+    }).join('');
+    nav.style.display=D[g].looks.length>1?'flex':'none';
+    rail.scrollTo({left:0});
+  }
+  document.querySelectorAll('.seg button').forEach(function(b){b.onclick=function(){document.querySelectorAll('.seg button').forEach(function(x){x.classList.remove('on')});b.classList.add('on');show(b.dataset.g)}});
+  document.getElementById('prevL').onclick=function(){rail.scrollBy({left:-300,behavior:'smooth'})};
+  document.getElementById('nextL').onclick=function(){rail.scrollBy({left:300,behavior:'smooth'})};
+  show('w');
+})();
+</script>
+
+<footer style="background:var(--navy);color:#cfe3ee;text-align:center;padding:34px 20px 40px;font-size:14px">
+  <div style="font-family:'Playfair Display',serif;font-size:20px;color:#fff">Together, Making Waves, Breaking Limits</div>
+  <p style="margin-top:6px;font-weight:300">RainPhil Inc. · Kick-Off 2027</p>
+</footer>
+
+<script>
+(function(){
+  var $=function(i){return document.getElementById(i)};
+  // cover
+  $('openBtn').onclick=function(){$('cover').classList.add('open');document.body.classList.remove('locked');setTimeout(function(){$('cover').style.display='none'},950)};
+  // countdown to Jan 7 2027, 00:00 Philippine time
+  var target=new Date('2027-01-07T00:00:00+08:00').getTime();
+  function tick(){
+    var d=target-Date.now();
+    if(d<=0){['d','h','m','s'].forEach(function(k){$('cd-'+k).textContent='0'});$('cdMsg').textContent="It's kick-off time! 🌊";return}
+    var s=Math.floor(d/1000);
+    $('cd-d').textContent=Math.floor(s/86400);
+    $('cd-h').textContent=String(Math.floor(s%86400/3600)).padStart(2,'0');
+    $('cd-m').textContent=String(Math.floor(s%3600/60)).padStart(2,'0');
+    $('cd-s').textContent=String(s%60).padStart(2,'0');
+  }
+  tick();setInterval(tick,1000);
+  // tabs
+  var tabs=document.querySelectorAll('.tab'),days=document.querySelectorAll('.day');
+  tabs.forEach(function(t){t.onclick=function(){tabs.forEach(function(x){x.classList.remove('on')});days.forEach(function(x){x.classList.remove('on')});t.classList.add('on');days[+t.dataset.d].classList.add('on')}});
+})();
+</script>
+</body>
+</html>
