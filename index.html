@@ -61,6 +61,48 @@ details.allr summary{cursor:pointer;padding:12px 16px;font-weight:600;color:var(
 </style>
 <style>@media (max-width:600px){#hero .sun{width:62px;height:62px;top:128px;right:7%}}</style>
 <style>.tabs{flex-wrap:nowrap;gap:6px}.tab{flex:1 1 0;min-width:0;padding:8px 2px;font-size:14px;white-space:nowrap;border-radius:18px;line-height:1.25}.tab small{font-size:9px;letter-spacing:.04em;white-space:nowrap}@media (max-width:360px){.tab{font-size:14px}}</style>
+<style>
+.sc{margin-top:26px;background:#0f2a47;color:#f5f1e8;border-radius:22px;padding:24px 20px;overflow:hidden}
+.sc .pre{font-size:11px;letter-spacing:.2em;color:#2bc4b3;font-weight:600;text-transform:uppercase}
+.sc h3{font-family:'Playfair Display',serif;color:#f5f1e8;font-size:clamp(34px,10vw,46px);line-height:1.05;margin:8px 0 6px}
+.sc .tg{color:#ffc857;font-weight:500;font-size:17px;margin-bottom:10px}
+.sc p.d{font-weight:300;opacity:.9;font-size:14.5px}
+.sc .chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.sc .chips span{border:1.5px solid #f5f1e8;border-radius:999px;padding:5px 14px;font-weight:600;font-size:13px}
+.sc .pz{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}
+.sc .pz div{border-radius:14px;padding:10px 10px 12px;font-size:10.5px;letter-spacing:.06em;font-weight:600;text-transform:uppercase}
+.sc .pz b{display:block;font-size:clamp(18px,5.4vw,26px);letter-spacing:0;margin-top:2px;font-family:'Poppins',sans-serif}
+.sc .p1{background:#ffc857;color:#0f2a47}.sc .p2{background:#f5f1e8;color:#0f2a47}.sc .p3{border:1.5px solid #2bc4b3;color:#2bc4b3}
+.sc .by{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;background:#f5f1e8;color:#0f2a47;border-radius:999px;padding:11px 20px;margin:10px 0 18px;font-weight:600}
+.sc .by span{font-size:12px;letter-spacing:.16em}.sc .by b{font-size:18px}
+.sc h5{font-size:12px;letter-spacing:.2em;color:#2bc4b3;margin:14px 0 8px}
+.sc .jr{margin-bottom:9px;font-size:14px}.sc .jr div{display:flex;justify-content:space-between}
+.sc .bar{height:7px;border-radius:4px;background:#1f4066;margin-top:4px}.sc .bar i{display:block;height:100%;border-radius:4px;background:#ffc857}
+.sc ol{list-style:none;counter-reset:n;font-size:14px}
+.sc li{counter-increment:n;padding-left:26px;position:relative;margin-bottom:9px;font-weight:300}
+.sc li::before{content:counter(n);position:absolute;left:0;color:#ffc857;font-weight:700}
+.sc .ft{border-top:1px solid #1f4066;margin-top:14px;padding-top:12px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:13px;opacity:.9}
+.sc .ft b{color:#fff}
+</style>
+<style>
+.day .sc h3{color:#f5f1e8;font-size:clamp(34px,10vw,46px)}
+.day .sc h5{margin:14px 0 8px}
+.day .sc .pz{grid-template-columns:repeat(3,minmax(0,1fr))}
+.day .sc .pz div{font-size:9.5px;letter-spacing:.04em;padding:9px 8px 11px}
+.day .sc .pz b{font-size:clamp(15px,4.8vw,24px)}
+.day .sc .by{border-radius:22px}
+.day .sc ol{margin:0;padding:0}
+.day .sc li{border-top:0;padding:0 0 0 26px;margin-bottom:9px}
+.day .sc li::before{content:counter(n);position:absolute;left:0;top:0;color:#ffc857;font-weight:700}
+</style>
+<style>
+.day .sc .pz{display:flex;flex-direction:column;gap:8px}
+.day .sc .pz div{display:flex;justify-content:space-between;align-items:center;font-size:12px;letter-spacing:.08em;padding:12px 16px;border-radius:14px}
+.day .sc .pz b{margin:0;font-size:24px}
+.day .sc .by{flex-wrap:nowrap;padding:12px 18px}
+.day .sc .by b{font-size:17px;white-space:nowrap}
+</style>
+<style>.day .sc .by span{white-space:nowrap}</style>
 </head>
 <body class="locked">
 
@@ -151,7 +193,7 @@ details.allr summary{cursor:pointer;padding:12px 16px;font-weight:600;color:var(
     <p>The Kick-Off Meeting is where we come together as one team to see where we stand, hear what each department has planned, and set the goals we will work on together this year. It only works when everyone is there, so we would love to see you.</p>
     <div class="vals">
       <div class="val"><b>One direction</b><span>Hear management's 2027 company direction and priorities.</span></div>
-      <div class="val"><b>Every team, one stage</b><span>Four department presentations on plans, targets and updates.</span></div>
+      <div class="val"><b>Every team, one stage</b><span>Nine department presentations on plans, targets and updates.</span></div>
       <div class="val"><b>Compliance and quality</b><span>Stay current on compliance and ISO updates.</span></div>
       <div class="val"><b>Recognition</b><span>Celebrate our people, achievements and tenures at the awards night.</span></div>
     </div>
@@ -297,6 +339,29 @@ section.block .lead{text-align:center;color:#41566b;margin-bottom:30px;font-weig
       <article class="look"><img src="images/river-1.jpg" alt="Boat with passengers inside the Underground River cave, with limestone formations and turquoise water"><div class="txt"><p>Paddle through the cave</p></div></article>
       <article class="look"><img src="images/river-2.jpg" alt="Boat with passengers in life vests at the Underground River cave entrance over turquoise water"><div class="txt"><p>The cave entrance</p></div></article>
     </div>
+    <div class="sc" id="songContest">
+      <div class="pre">RainPhil Kick Off Committee presents</div>
+      <h3>Song Contest</h3>
+      <div class="tg">Caring for Everyone, the RainPhil Way</div>
+      <p class="d">Submit an original song as a music video that celebrates our shared commitment to our customers, our country, and our family, and the health and well-being of everyone we care for.</p>
+      <div class="chips"><span>Customers</span><span>Country</span><span>Family</span><span>Health</span></div>
+      <div class="pz"><div class="p1">1st place<b>₱40,000</b></div><div class="p2">2nd place<b>₱15,000</b></div><div class="p3">Consolation<b>₱5,000</b></div></div>
+      <div class="by"><span>SUBMIT BY</span><b>January 5, 2027</b></div>
+      <h5>HOW WE JUDGE</h5>
+      <div class="jr"><div><span>Message and theme</span><b>30</b></div><div class="bar"><i style="width:100%"></i></div></div>
+      <div class="jr"><div><span>Lyrics and originality</span><b>25</b></div><div class="bar"><i style="width:83%"></i></div></div>
+      <div class="jr"><div><span>Music and sound</span><b>20</b></div><div class="bar"><i style="width:67%"></i></div></div>
+      <div class="jr"><div><span>Video and creativity</span><b>15</b></div><div class="bar"><i style="width:50%"></i></div></div>
+      <div class="jr"><div><span>Audience impact</span><b>10</b></div><div class="bar"><i style="width:33%"></i></div></div>
+      <h5>HOW TO JOIN</h5>
+      <ol>
+        <li>One entry per department. Every department is invited to join.</li>
+        <li>Original lyrics, in Filipino, English or both.</li>
+        <li>Music video of 2 to 4 minutes, with the lyrics shown on screen as the song plays.</li>
+        <li>Family-friendly. All videos play at the Kick Off.</li>
+      </ol>
+      <div class="ft"><span>Send your video to the Kick Off Committee</span><b>RainPhil Song Contest</b></div>
+    </div>
   </article>
   <article class="day">
     <div class="date">Sunday · January 10</div><h3>Farewell &amp; Travel Home</h3>
@@ -439,3 +504,6 @@ section.block .lead{text-align:center;color:#41566b;margin-bottom:30px;font-weig
 </script>
 </body>
 </html>
+
+
+
