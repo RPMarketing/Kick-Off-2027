@@ -2,7 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>RainPhil Kick-Off 2027 Invitation</title>
 <meta name="claude:search" content="An interactive digital invitation to a company kick-off meeting at a beach resort in Palawan, January 7-10, 2027. Open the cover, watch the countdown, browse the day-by-day schedule, read the Day 2 agenda, see the venue, and flip through a photo look book for the beach dress code. Ocean-themed with animated waves, like an event e-invite.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -10,6 +11,18 @@
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,800;1,600&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{--navy:#0a2540;--deep:#0d3b66;--teal:#14b8a6;--aqua:#7fdbd2;--sand:#f7ead2;--coral:#ff7a59;--ink:#10243a;--card:#ffffff}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+button,.tab,.btn{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+input,textarea,select{font-size:16px}
+img,svg{max-width:100%}
+#cover{top:0;left:0;right:0;bottom:0;height:100vh;height:100dvh;padding-top:max(24px,env(safe-area-inset-top));padding-bottom:max(24px,env(safe-area-inset-bottom))}
+#cover .stars{top:0;left:0;right:0;bottom:0}
+#hero{min-height:100vh;min-height:100svh}
+body.locked{height:100vh;height:100dvh}
+.env .flap{-webkit-clip-path:polygon(0 0,100% 0,50% 100%)}
+.env .bottom{-webkit-clip-path:polygon(0 100%,100% 100%,100% 0,50% 70%,0 0)}
+footer{padding-bottom:max(40px,env(safe-area-inset-bottom))!important}
+@media (max-width:380px){.tab{padding:9px 14px}.count{gap:8px}.letter{padding:24px 16px!important}}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{font-family:'Poppins',system-ui,sans-serif;color:var(--ink);background:var(--sand);line-height:1.55;overflow-x:hidden}
@@ -17,6 +30,37 @@ body.locked{overflow:hidden;height:100vh}
 h1,h2,h3{font-family:'Playfair Display',Georgia,serif}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
+<style>
+.sub4{font-family:'Playfair Display',serif;color:var(--deep);font-size:20px;margin:22px 0 4px}
+.sub4 + p{color:#6a7c8e;font-size:13.5px;margin-bottom:12px}
+.flg{display:grid;gap:12px}
+.fcard{border-radius:16px;padding:14px 16px;background:#eaf6f5;border:1px solid #14b8a633}
+.fcard h5{font-size:14px;color:var(--deep);margin-bottom:6px}
+.fcard h5 small{font-weight:400;color:#6a7c8e}
+.leg{display:grid;grid-template-columns:auto 1fr;gap:3px 12px;font-size:14px;align-items:baseline;margin-top:4px}
+.leg b{color:var(--teal);font-weight:600;font-size:12px;letter-spacing:.08em}
+.air{font-weight:500}
+.tkt{margin-top:12px;padding:10px 14px;border-radius:12px;background:#fff3d6;border:1.5px solid #f2b84b;color:#7a5200;font-size:14px;font-weight:500}
+.find{width:100%;font:inherit;padding:12px 14px;border:1.5px solid #c9d6e2;border-radius:12px;background:#fbfdff}
+.find:focus{outline:2px solid var(--teal);border-color:var(--teal)}
+#roomRes .rr{margin-top:10px;background:var(--deep);color:#fff;border-radius:16px;padding:14px 16px}
+#roomRes .rr .n{font-size:13px;color:var(--aqua)}
+#roomRes .rr .no{font-family:'Playfair Display',serif;font-size:30px;line-height:1.1}
+#roomRes .rr .m{font-size:13px;opacity:.9;margin-top:4px}
+#roomRes .rr .m div{margin-top:3px}
+.nores{margin-top:10px;font-size:14px;color:#6a7c8e}
+details.allr{margin-top:14px;border:1px solid #0d3b6622;border-radius:14px;overflow:hidden}
+details.allr summary{cursor:pointer;padding:12px 16px;font-weight:600;color:var(--deep);background:#f3f8fb}
+.rg{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px;padding:12px}
+.rm{border:1px solid #0d3b6622;border-radius:12px;padding:10px 12px;font-size:13.5px}
+.rm b{font-family:'Playfair Display',serif;font-size:20px;color:var(--deep)}
+.rm i{display:block;font-style:normal;color:#6a7c8e;font-size:12px;margin-bottom:4px}
+.rm span{display:block}
+.tag{display:inline-block;font-size:10px;letter-spacing:.06em;border-radius:6px;padding:1px 6px;margin-left:4px;vertical-align:middle;color:#fff}
+.tag.pal{background:#1b5fa8}.tag.ceb{background:#e08a1e}.tag.o{background:#7b8794}
+</style>
+<style>@media (max-width:600px){#hero .sun{width:62px;height:62px;top:128px;right:7%}}</style>
+<style>.tabs{flex-wrap:nowrap;gap:6px}.tab{flex:1 1 0;min-width:0;padding:8px 2px;font-size:14px;white-space:nowrap;border-radius:18px;line-height:1.25}.tab small{font-size:9px;letter-spacing:.04em;white-space:nowrap}@media (max-width:360px){.tab{font-size:14px}}</style>
 </head>
 <body class="locked">
 
@@ -72,7 +116,7 @@ h1,h2,h3{font-family:'Playfair Display',Georgia,serif}
   <div class="sun"></div>
   <div class="kicker">You're invited to the</div>
   <h1>2027<br><em>Kick-Off</em><br>Meeting</h1>
-  <p class="tag">Together, Making Waves, Breaking Limits</p>
+  <p class="tag">Together,<br>Making Waves, Breaking Limits</p>
   <p class="formal">Let's come together as one RainPhil team and set our direction for the year ahead.</p>
   <p class="when">JANUARY 7 – 10, 2027</p>
   <p class="where">Amorita Resort · Puerto Princesa, Palawan</p>
@@ -112,7 +156,7 @@ h1,h2,h3{font-family:'Playfair Display',Georgia,serif}
       <div class="val"><b>Recognition</b><span>Celebrate our people, achievements and tenures at the awards night.</span></div>
     </div>
     <p style="margin-top:20px">See you in Palawan!</p>
-    <div class="sig">Together, making waves,<br>RainPhil Kick-Off 2027</div>
+    <div class="sig">Together, Making Waves, Breaking Limits</div>
   </div>
 </section>
 
@@ -166,7 +210,28 @@ section.block .lead{text-align:center;color:#41566b;margin-bottom:30px;font-weig
   </div>
   <article class="day on">
     <div class="date">Thursday · January 7</div><h3>Arrival &amp; Welcome</h3>
-    <ul><li>Travel to Puerto Princesa, Palawan</li><li>Check-in at Amorita Resort</li><li>Welcome dinner and settling in</li></ul>
+    <ul><li>Travel to Puerto Princesa, Palawan</li><li>Check-in at Amorita Resort</li><li>Settle in and rest up for the big day</li></ul>
+    <h4 class="sub4">Flight details</h4>
+    <p>Manila to Puerto Princesa, with your group's flight shown beside your name in the room list.</p>
+    <div class="flg">
+      <div class="fcard"><h5>From Manila <small>· 56 of us, on two flights</small></h5>
+        <div class="leg"><b>JAN 7</b><span><span class="air">Cebu Pacific</span> · 9:35 AM – 11:15 AM</span><b></b><span><span class="air">Philippine Airlines</span> · 12:35 PM – 1:55 PM</span></div>
+        <div class="leg"><b>JAN 10</b><span><span class="air">Cebu Pacific</span> · 12:30 PM – 2:10 PM</span><b></b><span><span class="air">Philippine Airlines</span> · 2:35 PM – 4:00 PM</span></div></div>
+      <div class="fcard"><h5>From Davao <small>· Faith Flores, Jann Neil Bonje</small></h5>
+        <div class="leg"><b>JAN 7</b><span><span class="air">Philippine Airlines</span> · 8:25 AM – 3:35 PM</span><b>JAN 10</b><span><span class="air">Cebu Pacific</span> · 1:45 PM – 6:10 PM</span></div></div>
+      <div class="fcard"><h5>From Iloilo <small>· Rho Francis Espina</small></h5>
+        <div class="leg"><b>JAN 7</b><span><span class="air">Cebu Pacific</span> · 11:05 AM – 12:10 PM</span><b>JAN 10</b><span><span class="air">Cebu Pacific</span> · 12:40 PM – 1:50 PM</span></div></div>
+      <div class="fcard"><h5>From Cebu <small>· Katrina Angela Purca</small></h5>
+        <div class="leg"><b>JAN 7</b><span><span class="air">Cebu Pacific</span> · 2:30 PM – 3:55 PM</span><b>JAN 10</b><span><span class="air">Cebu Pacific</span> · 1:45 PM – 3:05 PM</span></div></div>
+    </div>
+    <div class="tkt">🎫 Individual flight tickets to follow.</div>
+
+    <h4 class="sub4">Room assignments</h4>
+    <p>Amorita Resort &amp; Spa · January 7 – 10, 2027. Type your name to find your room.</p>
+    <input class="find" id="roomFind" type="search" placeholder="Type your name…" autocomplete="off">
+    <div id="roomRes"></div>
+    <details class="allr"><summary>See all 22 rooms</summary><div class="rg" id="roomAll"></div></details>
+
   </article>
   <article class="day">
     <div class="date">Friday · January 8</div><h3>Kick-Off Meeting</h3>
@@ -196,7 +261,7 @@ section.block .lead{text-align:center;color:#41566b;margin-bottom:30px;font-weig
     <div class="it"><div class="t">3:45 – 4:15 PM</div><div class="a">Closing remarks and group photo<small>Management and host</small></div></div>
     <div class="it eve"><div class="t">Evening</div><div class="a">🌅 Golden Hour: Afterglow<small>Social night, dinner and awards. Program to follow.</small></div></div>
   </div>
-    <div class="card light gh" style="margin-top:18px;background:linear-gradient(135deg,#fff3e2,#ffd9b8)"><span class="em">🌅</span><h3>Golden Hour: Afterglow</h3><p>Social night, dinner and awards at the Dita Hall Function Room.<br>Hosts: Ms. Gab &amp; Sir JM<br>Program to follow.</p><span class="chip">Jan 8 · Evening</span></div>
+    <div class="card light gh" style="margin-top:18px;background:linear-gradient(135deg,#fff3e2,#ffd9b8)"><span class="em">🌅</span><h3>Golden Hour: Afterglow</h3><p>Social night, dinner and awards at the Dita Hall Function Room.<br>Hosts: Ms. Gab &amp; Sir JM<br>Program to follow.</p><p style="margin-top:10px;font-weight:500;color:#b4492a">🏆 There will be a Best Dressed award. Come in your Golden Hour best!</p><span class="chip">Jan 8 · Evening</span></div>
     <div id="lookbook" style="margin-top:26px">
   <h4 style="font-family:'Playfair Display',serif;color:var(--deep);font-size:20px;margin-bottom:4px">Look book</h4>
   <p style="color:#41566b;font-weight:300;margin-bottom:16px">Dress code for Golden Hour: Afterglow</p>
@@ -212,13 +277,18 @@ section.block .lead{text-align:center;color:#41566b;margin-bottom:30px;font-weig
   <div class="rule" id="ruleTxt"></div>
   <div class="rail" id="rail"></div>
   <div class="nav" id="nav"><button id="prevL" aria-label="Previous look">‹</button><button id="nextL" aria-label="Next look">›</button></div>
-  <p class="note" style="text-align:center;margin-top:14px">Style inspiration only. Wear what feels comfortable and breezy.</p>
+  <p class="note" style="text-align:center;margin-top:14px">Style inspiration only. Wear what feels comfortable and breezy. 🏆 Best Dressed will be awarded at Golden Hour: Afterglow.</p>
 </div>
   </article>
   <article class="day">
     <div class="date">Saturday · January 9</div><h3>Explore Palawan</h3>
-    <ul><li>Tour and free-and-easy time, prepared by the Tour committee</li></ul>
+    <ul><li>Puerto Princesa Underground River tour and free-and-easy time, prepared by the Tour committee</li></ul>
     <p class="note">Tour details to be announced.</p>
+    <h4 class="sub4">Puerto Princesa Underground River</h4>
+    <div class="rail" id="riverRail" style="justify-content:flex-start">
+      <article class="look"><img src="images/river-1.jpg" alt="Boat with passengers inside the Underground River cave, with limestone formations and turquoise water"><div class="txt"><p>Paddle through the cave</p></div></article>
+      <article class="look"><img src="images/river-2.jpg" alt="Boat with passengers in life vests at the Underground River cave entrance over turquoise water"><div class="txt"><p>The cave entrance</p></div></article>
+    </div>
   </article>
   <article class="day">
     <div class="date">Sunday · January 10</div><h3>Farewell &amp; Travel Home</h3>
@@ -333,6 +403,30 @@ section.block .lead{text-align:center;color:#41566b;margin-bottom:30px;font-weig
   // tabs
   var tabs=document.querySelectorAll('.tab'),days=document.querySelectorAll('.day');
   tabs.forEach(function(t){t.onclick=function(){tabs.forEach(function(x){x.classList.remove('on')});days.forEach(function(x){x.classList.remove('on')});t.classList.add('on');days[+t.dataset.d].classList.add('on')}});
+})();
+</script>
+
+<script>
+(function(){
+  var R=[{"t":"Junior Suite","b":"Twin w/ Day Bed","n":202,"p":[["Mark Joseph Lolong","MNL-CEB"],["Christopher Grajo","MNL-CEB"]]},{"t":"Junior Suite","b":"Twin w/ Day Bed","n":208,"p":[["Esheen Baguioso","MNL-CEB"],["Jayson Relox","MNL-PAL"],["Christopher Memorando","MNL-PAL"]]},{"t":"Junior Suite","b":"Twin w/ Day Bed","n":305,"p":[["Gian Carlo Jores","MNL-PAL"],["Cris Dan Bajacan","MNL-PAL"],["John Carlo Fausto","MNL-CEB"]]},{"t":"Junior Suite","b":"Twin w/ Day Bed","n":306,"p":[["Sebastian Isaac Cruz","MNL-PAL"],["Francis Tim Andaya","MNL-PAL"],["Rolen Ramirez","MNL-CEB"]]},{"t":"Junior Suite","b":"Twin w/ Day Bed","n":307,"p":[["Yllar Yjeco Asis","MNL-CEB"],["Jimwell Obanan","MNL-CEB"],["Christian Palma","MNL-PAL"]]},{"t":"Junior Suite","b":"Twin w/ Day Bed","n":308,"p":[["Gale Rodelas","MNL-PAL"],["Mark Jayson Carinan","MNL-CEB"],["Christian Charles Reyes","MNL-CEB"]]},{"t":"Junior Suite","b":"Twin w/ Day Bed","n":309,"p":[["Jann Neil Bonje","DVO"],["Rho Francis Espina","ILO"],["Joselito Sinapilo","MNL-CEB"]]},{"t":"Junior Suite","b":"Twin w/ Day Bed","n":310,"p":[["Jonald Magmanlac","MNL-PAL"],["Joemil Herbabuena","MNL-CEB"],["Michael Evangelista","MNL-PAL"]]},{"t":"Premiere Suite","b":"King w/ Day Bed","n":321,"p":[["Choon Seng Patrick Ng","MNL-PAL"]]},{"t":"Premiere Suite","b":"King w/ Day Bed","n":322,"p":[["Jeremy Kah Hoe Chen","MNL-PAL"]]},{"t":"Premiere Suite","b":"King w/ Day Bed","n":324,"p":[["Jaime Angeles","MNL-PAL"],["Jerry Puno","MNL-CEB"]]},{"t":"Premiere Suite","b":"King w/ Day Bed","n":325,"p":[["Rosette Velez","MNL-PAL"],["Anne Lorraine Espeleta","MNL-PAL"],["Pamela Chloe San Roque","MNL-PAL"]]},{"t":"Premiere Suite","b":"King w/ Day Bed","n":326,"p":[["Ana Angeline Tamondong","MNL-PAL"],["Liezl Vidayo","MNL-PAL"],["Jhoana Salac","MNL-CEB"]]},{"t":"Premiere Suite","b":"King w/ Day Bed","n":327,"p":[["Jahzeel Velarde","MNL-PAL"],["Ma. Carmina Garcia","MNL-CEB"],["Denise Tolentino","MNL-PAL"]]},{"t":"Premiere Suite","b":"King w/ Day Bed","n":328,"p":[["Maria Sofel Taway","MNL-CEB"],["Krystal Hate","MNL-CEB"],["Kristanna Daniel David","MNL-PAL"]]},{"t":"Premiere Suite","b":"King w/ Day Bed","n":329,"p":[["Bea Lerios","MNL-CEB"],["Abigail Perona","MNL-CEB"],["Gabrielle Lavitoria","MNL-CEB"]]},{"t":"Premiere Suite","b":"King w/ Day Bed","n":333,"p":[["Donna May Cornado","MNL-CEB"],["Keicee Cauilan","MNL-PAL"],["Charlene Claudette Inao","MNL-PAL"]]},{"t":"Premiere Suite","b":"King w/ Day Bed","n":336,"p":[["Ma. Anika Dawn De Lima","MNL-CEB"],["Neshly Torino","MNL-CEB"],["Katrina Angela Purca","CEB"]]},{"t":"Premiere Suite","b":"King w/ Day Bed","n":337,"p":[["Faith Flores","DVO"],["Dona Laron","MNL-PAL"],["Pauline Trisha Salmingo","MNL-PAL"]]},{"t":"Premiere Suite","b":"King w/ Day Bed","n":338,"p":[["Ellinore Cruz","MNL-CEB"],["Mary Anne Briones","MNL-CEB"],["Casandra Grace Famorcan","MNL-CEB"]]},{"t":"Premiere Suite","b":"King w/ Day Bed","n":339,"p":[["Rica Policarpio","MNL-PAL"],["Kimberly Dato","MNL-CEB"],["Dawn Danielle Dy","MNL-CEB"]]},{"t":"Premiere Suite","b":"King w/ Day Bed","n":340,"p":[["Kriscelle Magat","MNL-PAL"],["Ezzale Jundra Gilbang","MNL-PAL"],["Irene Rose Gutierrez","MNL-CEB"]]}];
+  var FL={'MNL-PAL':['Manila','Philippine Airlines','12:35 PM – 1:55 PM','2:35 PM – 4:00 PM','pal'],'MNL-CEB':['Manila','Cebu Pacific','9:35 AM – 11:15 AM','12:30 PM – 2:10 PM','ceb'],'DVO':['Davao','Philippine Airlines out, Cebu Pacific back','8:25 AM – 3:35 PM','1:45 PM – 6:10 PM','o'],'ILO':['Iloilo','Cebu Pacific','11:05 AM – 12:10 PM','12:40 PM – 1:50 PM','o'],'CEB':['Cebu','Cebu Pacific','2:30 PM – 3:55 PM','1:45 PM – 3:05 PM','o']};
+  function esc(t){return String(t).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+  function tag(g){var f=FL[g];return '<span class="tag '+f[4]+'">'+(g==='MNL-PAL'?'PAL':g==='MNL-CEB'?'CEB PAC':f[0].toUpperCase())+'</span>'}
+  document.getElementById('roomAll').innerHTML=R.map(function(r){
+    return '<div class="rm"><b>'+r.n+'</b><i>'+esc(r.t)+' · '+esc(r.b)+'</i>'+r.p.map(function(p){return '<span>'+esc(p[0])+tag(p[1])+'</span>'}).join('')+'</div>';
+  }).join('');
+  var inp=document.getElementById('roomFind'),out=document.getElementById('roomRes');
+  inp.addEventListener('input',function(){
+    var q=inp.value.toLowerCase().replace(/[^a-z0-9 ]/g,' ').split(/\s+/).filter(Boolean);
+    if(!q.length){out.innerHTML='';return}
+    var hits=[];
+    R.forEach(function(r){r.p.forEach(function(p){var n=p[0].toLowerCase();if(q.every(function(t){return n.indexOf(t)>-1}))hits.push([r,p])})});
+    if(!hits.length){out.innerHTML='<div class="nores">No match yet. Try your first or last name.</div>';return}
+    out.innerHTML=hits.slice(0,6).map(function(h){
+      var r=h[0],p=h[1],f=FL[p[1]],mates=r.p.filter(function(x){return x!==p}).map(function(x){return esc(x[0])});
+      return '<div class="rr"><div class="n">'+esc(p[0])+'</div><div class="no">Room '+r.n+'</div><div class="m"><div>'+esc(r.t)+' · '+esc(r.b)+'</div><div>Roommates: '+(mates.length?mates.join(', '):'none listed')+'</div><div>✈️ Jan 7: '+f[2]+' · Jan 10: '+f[3]+' ('+esc(f[1])+')</div></div></div>';
+    }).join('');
+  });
 })();
 </script>
 </body>
